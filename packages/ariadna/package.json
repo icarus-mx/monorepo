@@ -1,0 +1,31 @@
+{
+  "name": "@icarusmx/ariadna",
+  "version": "1.0.0",
+  "description": "File explorer & IDE in terminal - Neovim setup for Icarus students",
+  "type": "module",
+  "bin": {
+    "ariadna": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "neovim",
+    "lazyvim",
+    "editor",
+    "ide",
+    "terminal",
+    "icarus"
+  ],
+  "author": "Icarus MX",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/icarusmx/tools.git",
+    "directory": "packages/ariadna"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "ora": "^8.0.1"
+  }
+}

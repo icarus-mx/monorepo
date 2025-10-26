@@ -1,0 +1,33 @@
+{
+  "name": "@icarusmx/vandeley",
+  "version": "0.1.0",
+  "description": "CLI tool for batch converting Mermaid diagrams to PDF",
+  "type": "module",
+  "main": "lib/index.js",
+  "bin": {
+    "vandeley": "bin/vandeley.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mermaid",
+    "diagram",
+    "pdf",
+    "cli",
+    "documentation",
+    "mmd"
+  ],
+  "author": "Icarus MX",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/icarusmx/vandeley.git"
+  },
+  "dependencies": {
+    "@mermaid-js/mermaid-cli": "^11.4.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

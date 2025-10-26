@@ -1,0 +1,36 @@
+{
+  "name": "@icarusmx/skillful",
+  "version": "0.1.1",
+  "description": "Lightweight agent orchestration framework with progressive disclosure for token-efficient AI interactions",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "example": "node examples/basic.js"
+  },
+  "keywords": [
+    "ai",
+    "agents",
+    "orchestration",
+    "llm",
+    "claude",
+    "skills",
+    "progressive-disclosure",
+    "token-efficient",
+    "framework"
+  ],
+  "author": "Icarus MX",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/icarusmx/skillful.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3"
+  }
+}
